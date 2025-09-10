@@ -1,3 +1,6 @@
+<img width="1692" height="747" alt="image" src="https://github.com/user-attachments/assets/51d450ba-1e09-4a38-b86c-cc308822c485" />
+
+
 # 📊 Superstore Sales Analysis
 
 ## Overview

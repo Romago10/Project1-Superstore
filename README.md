@@ -1,32 +1,64 @@
-<img width="1692" height="747" alt="image" src="https://github.com/user-attachments/assets/51d450ba-1e09-4a38-b86c-cc308822c485" />
+# Project 1: Superstore Sales & Profitability Dashboard
+
+<img width="1692" height="747" alt="image" src="https://github.com/user-attachments/assets/17a54a88-1ea8-40bd-a115-1e3218a8bf0b" />
 
 
-# 📊 Superstore Sales Analysis
+---
 
-## Overview
-This project analyzes the [Superstore dataset](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final) to uncover insights into sales, profit, and customer behavior.  
-The goal is to answer key business questions and create an interactive Power BI dashboard for decision-making.
+## Project Overview
+This project uses the **Superstore dataset** to build an interactive **Power BI dashboard** that analyzes sales, profitability, and discount strategies across products, categories, and time. The goal is to provide actionable insights into which factors drive revenue and how discounting impacts profitability.
 
-## Guiding Questions
-1. Which product categories and sub-categories generate the highest sales and profit?  
-2. How do discounts impact profit margins — do they actually drive more revenue, or cause losses?  
-3. Which customer segments (Consumer, Corporate, Home Office) contribute the most to sales and profitability?  
-4. Which regions and states are the most profitable, and which ones are underperforming?  
-5. How have sales and profits changed over time (monthly/yearly)?  
-6. Are there seasonal trends in order volume, sales, or discounts offered?  
+---
 
 ## Tools & Skills Used
-- **Excel** – Initial exploration and data cleaning  
-- **SQL** – Querying sales trends, profit margins, and customer segments  
-- **Power BI** – Data visualization and dashboard creation  
-- **GitHub** – Documentation and project sharing  
+- **Power BI** (data modeling, DAX measures, interactive visuals)
+- **Data Visualization** (KPIs, trend analysis, comparative charts)
+- **Business Analysis** (profitability, discount impact, product performance)
 
-## Key Insights (to be updated after analysis)
-- Example: Technology products drive the highest profit, while Furniture shows the lowest margins.  
-- Example: Discounts above 30% consistently lead to losses.  
-- Example: The West region is the most profitable, while the South underperforms.  
+---
 
-## Dashboard
-![Dashboard Screenshot](dashboard/dashboard-screenshot.png)
+## Dataset
+- **Source:** Superstore sample dataset (2014–2017)  
+- **Size:** ~10k records of orders  
+- **Fields:** Sales, Profit, Discounts, Orders, Product Categories, Regions, Segments  
 
-## Repository Structure
+---
+
+## Dashboard Features
+- **KPIs:**  
+  - Total Sales: **$2.30M**  
+  - Total Profit: **$286.4K**  
+  - Profit Margin: **12.5%**  
+  - Total Orders: **5009**  
+  - Avg. Order Value: **$458.61**  
+  - Avg. Ship Days: **3.96**  
+
+- **Interactive Visuals:**  
+  - Sales vs Profit by Sub-Category  
+  - Sales & Profit Growth Over Time  
+  - Profitability by Discount Levels  
+  - Profit Margin by Product (scatter analysis)  
+  - Slicers for Region, Segment, and Order Year  
+
+---
+
+## Key Insights
+- **Phones and Chairs** drive the highest sales, though profitability varies by sub-category.  
+- **Profit margin is 12.5% overall**, but uneven across products and regions.  
+- **Discounts above 20% hurt profitability significantly**, with **31%+ discounts leading to negative margins**.  
+- **Sales growth** was steady from 2014–2017, while **profit growth lagged behind**, suggesting potential pricing or discount strategy issues.  
+
+---
+
+## Next Steps
+- Apply advanced **DAX measures** (year-over-year growth, cumulative KPIs).  
+- Add **drill-through pages** for product-level insights.  
+- Compare results with **Python exploratory data analysis (EDA)** to validate findings.  
+- Expand to other datasets (HR, Finance, Marketing) to demonstrate versatility.  
+
+---
+
+ **Author:** Rowan Celestino  
+ **Date:** September 2025  
+
+---
